@@ -82,5 +82,5 @@ Below is a table that compares the nodes studied and an Iphone 6 to illustrate t
 For these prototypes, the different components are connected through an experiment board (the ports in the upper and lower ends have the same voltage horizontally and in the middle parts of the board, the ports have the same voltage vertically).
 Resistors of 220Ω have been used to prevent the lamps from boiling over so they do not burn and a 10μF capacitor in the first circuit to stabilize the voltages and currents circulating throughout the circuit.
 
-![*Arduino-based Object Mount (Uno Left) and (MKR1000 Right)*](https://github.com/AbdramCoulby/IoT-Standard-Platform/blob/master/Architecture/Images/montage_architecture.PNG "Arduino-based Object Mount")
+![*Arduino-based Object Mount (Uno Left) and (MKR1000 Right)*](https://github.com/AbdramCoulby/IoT-Standard-Platform/blob/master/Architecture/Images/montage_architecture.png "Arduino-based Object Mount")
 
